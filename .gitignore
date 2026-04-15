@@ -1,0 +1,20 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# dbt Profiles and Secrets
+profiles.yml
+zbd_dbt_dev/profiles.yml
+
+
+# dbt Generated Folders
+zbd_dbt_dev/target/
+zbd_dbt_dev/dbt_packages/
+zbd_dbt_dev/logs/
